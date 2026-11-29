@@ -1,24 +1,36 @@
 {
   "schema_version": 1,
-  "service_date": "2026-11-22",
-  "updated_at": "2026-11-16",
+  "service_date": "2026-11-29",
+  "updated_at": "2026-11-29",
   "announcements": [
     {
       "title": "Family Sunday",
-      "when": "Sunday, November 29, 10:00 a.m.",
+      "when": "Today, Sunday, November 29, 10:00 a.m.",
       "details": "The first Sunday of Advent. Our students lead worship, and all ages stay together for the whole service. We read John 11, where Jesus raises Lazarus.",
       "location": "Fillmore Christian Church"
     },
     {
       "title": "Deck the Halls",
-      "when": "Sunday, November 29, after worship",
+      "when": "Today, Sunday, November 29, after worship",
       "details": "Stay after the service and help us decorate the church for Christmas. All ages are welcome.",
       "location": "Fillmore Christian Church"
     },
     {
       "title": "Food Pantry",
       "when": "November 2026",
-      "details": "The Andrew County Food Pantry November collection is baking supplies: vanilla, baking powder, baking soda, chocolate chips and the like. Next Sunday is the last Sunday to bring them."
+      "details": "The Andrew County Food Pantry November collection is baking supplies: vanilla, baking powder, baking soda, chocolate chips and the like. Today is the last Sunday to bring them."
+    },
+    {
+      "title": "December Breakfast",
+      "when": "Sunday, December 6, 9:45 a.m.",
+      "details": "Our first Sunday fellowship breakfast runs from 9:45 to 10:10 a.m. before worship. Everyone is welcome.",
+      "location": "Fillmore Christian Church"
+    },
+    {
+      "title": "Next Sunday",
+      "when": "Sunday, December 6, about 10:10 a.m.",
+      "details": "Blind to Seeing: in John 9 Jesus gives sight to a man born blind.",
+      "location": "Fillmore Christian Church"
     },
     {
       "title": "Ice Skating Party",
