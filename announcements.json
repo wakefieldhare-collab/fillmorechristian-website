@@ -1,30 +1,8 @@
 {
   "schema_version": 1,
-  "service_date": "2026-11-29",
-  "updated_at": "2026-11-29",
+  "service_date": "2026-12-06",
+  "updated_at": "2026-11-30",
   "announcements": [
-    {
-      "title": "Family Sunday",
-      "when": "Today, Sunday, November 29, 10:00 a.m.",
-      "details": "The first Sunday of Advent. Our students lead worship, and all ages stay together for the whole service. We read John 11, where Jesus raises Lazarus.",
-      "location": "Fillmore Christian Church"
-    },
-    {
-      "title": "Deck the Halls",
-      "when": "Today, Sunday, November 29, after worship",
-      "details": "Stay after the service and help us decorate the church for Christmas. All ages are welcome.",
-      "location": "Fillmore Christian Church"
-    },
-    {
-      "title": "Food Pantry",
-      "when": "November 2026",
-      "details": "The Andrew County Food Pantry November collection is baking supplies: vanilla, baking powder, baking soda, chocolate chips and the like. Today is the last Sunday to bring them."
-    },
-    {
-      "title": "December Food Pantry",
-      "when": "December 2026",
-      "details": "The Andrew County Food Pantry December collection is canned protein, such as chili, beef, or hearty soup or stew. Please no fish or chicken. Bring a can or two any Sunday in December."
-    },
     {
       "title": "December Breakfast",
       "when": "Sunday, December 6, 9:45 a.m.",
@@ -32,9 +10,20 @@
       "location": "Fillmore Christian Church"
     },
     {
-      "title": "Next Sunday",
+      "title": "Second Sunday of Advent",
       "when": "Sunday, December 6, about 10:10 a.m.",
       "details": "Blind to Seeing: in John 9 Jesus gives sight to a man born blind.",
+      "location": "Fillmore Christian Church"
+    },
+    {
+      "title": "Food Pantry",
+      "when": "December 2026",
+      "details": "The Andrew County Food Pantry December collection is canned protein, such as chili, beef, or hearty soup or stew. Please no fish or chicken. Bring a can or two any Sunday in December."
+    },
+    {
+      "title": "Lessons and Carols",
+      "when": "Sunday, December 20, 10:00 a.m.",
+      "details": "Nine Scripture readings tell the Christmas story, with a carol after each one. There is no Sunday School that day.",
       "location": "Fillmore Christian Church"
     },
     {
