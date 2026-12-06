@@ -15,7 +15,8 @@ param(
     [string]$PublishTimeLocal = "",
     [string]$TimeZoneId = "Central Standard Time",
     [string]$BaseAudioUrl = "https://www.fillmorechristian.org/media",
-    [string]$Bucket = "",
+    # Official sermon audio bucket (SETUP-GUIDE.md).
+    [string]$Bucket = "fillmore-christian-sermons",
     [switch]$UploadR2,
     [switch]$SkipBuild,
     # Second copy of every website sermon file, on the church Google Drive.
@@ -341,6 +342,14 @@ function Update-PodcastManifest {
 
 if (-not (Test-Path -LiteralPath $AudioPath)) {
     throw "Audio file not found: $AudioPath"
+}
+
+# Check upload settings and Cloudflare sign-in before any site file changes, so a failure leaves nothing half done.
+if ($UploadR2) {
+    if (-not $Bucket) {
+        throw "Pass -Bucket when using -UploadR2."
+    }
+    Assert-CloudflareAuth -Wrangler (Get-WranglerInvocation)
 }
 
 $resolvedAudioPath = (Resolve-Path -LiteralPath $AudioPath).Path
