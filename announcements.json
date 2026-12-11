@@ -1,20 +1,8 @@
 {
   "schema_version": 1,
-  "service_date": "2026-12-06",
-  "updated_at": "2026-11-30",
+  "service_date": "2026-12-13",
+  "updated_at": "2026-12-11",
   "announcements": [
-    {
-      "title": "December Breakfast",
-      "when": "Sunday, December 6, 9:45 a.m.",
-      "details": "Our first Sunday fellowship breakfast runs from 9:45 to 10:10 a.m. before worship. Everyone is welcome.",
-      "location": "Fillmore Christian Church"
-    },
-    {
-      "title": "Second Sunday of Advent",
-      "when": "Sunday, December 6, about 10:10 a.m.",
-      "details": "Blind to Seeing: in John 9 Jesus gives sight to a man born blind.",
-      "location": "Fillmore Christian Church"
-    },
     {
       "title": "Food Pantry",
       "when": "December 2026",
@@ -24,6 +12,12 @@
       "title": "Lessons and Carols",
       "when": "Sunday, December 20, 10:00 a.m.",
       "details": "Nine Scripture readings tell the Christmas story, with a carol after each one. Sunday School meets at 9:00 as usual.",
+      "location": "Fillmore Christian Church"
+    },
+    {
+      "title": "Worship After Christmas",
+      "when": "Sunday, December 27, 10:00 a.m.",
+      "details": "We have no Christmas Eve or Christmas Day service this year. Join us for worship on the Sunday after Christmas.",
       "location": "Fillmore Christian Church"
     },
     {
