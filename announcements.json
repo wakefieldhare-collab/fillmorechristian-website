@@ -1,13 +1,8 @@
 {
   "schema_version": 1,
-  "service_date": "2026-12-13",
-  "updated_at": "2026-12-11",
+  "service_date": "2026-12-20",
+  "updated_at": "2026-12-14",
   "announcements": [
-    {
-      "title": "Food Pantry",
-      "when": "December 2026",
-      "details": "The Andrew County Food Pantry December collection is canned protein, such as chili, beef, or hearty soup or stew. Please no fish or chicken. Bring a can or two any Sunday in December."
-    },
     {
       "title": "Lessons and Carols",
       "when": "Sunday, December 20, 10:00 a.m.",
@@ -15,10 +10,21 @@
       "location": "Fillmore Christian Church"
     },
     {
+      "title": "Gift Wrapping Party",
+      "when": "Sunday, December 20, right after worship",
+      "details": "Stay after the service and help us wrap the gifts for our Adopt a Family.",
+      "location": "Fillmore Christian Church"
+    },
+    {
       "title": "Worship After Christmas",
       "when": "Sunday, December 27, 10:00 a.m.",
       "details": "We have no Christmas Eve or Christmas Day service this year. Join us for worship on the Sunday after Christmas.",
       "location": "Fillmore Christian Church"
+    },
+    {
+      "title": "Food Pantry",
+      "when": "December 2026",
+      "details": "The Andrew County Food Pantry December collection is canned protein, such as chili, beef, or hearty soup or stew. Please no fish or chicken. Bring a can or two any Sunday in December."
     },
     {
       "title": "Ice Skating Party",
