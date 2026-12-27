@@ -88,8 +88,17 @@ function Get-WranglerInvocation {
 function Assert-CloudflareAuth {
     param([object]$Wrangler)
 
-    $whoamiOutput = & $Wrangler.Command @($Wrangler.PrefixArgs) whoami 2>&1
-    if ($LASTEXITCODE -ne 0 -or ($whoamiOutput -join "`n") -match "not authenticated") {
+    # Wrangler writes ordinary notices to stderr. Under ErrorActionPreference Stop,
+    # Windows PowerShell would turn them into a failure, so judge by exit code and text.
+    $savedPreference = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    try {
+        $whoamiOutput = @(& $Wrangler.Command @($Wrangler.PrefixArgs) whoami 2>&1 | ForEach-Object { "$_" })
+        $whoamiExitCode = $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $savedPreference
+    }
+    if ($whoamiExitCode -ne 0 -or ($whoamiOutput -join "`n") -match "not authenticated") {
         throw "Cloudflare is not authenticated. Run npx wrangler login first."
     }
 }

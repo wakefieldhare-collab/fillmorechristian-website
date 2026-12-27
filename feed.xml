@@ -5,7 +5,7 @@
     <atom:link href="https://www.fillmorechristian.org/podcast-category/fillmore-christian/feed/podcast" rel="self" type="application/rss+xml" />
     <link>https://www.fillmorechristian.org</link>
     <description>The Bible teaching archives of Fillmore Christian Church in Fillmore, Missouri.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 16:36:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:30:00 +0000</lastBuildDate>
     <language>en-US</language>
     <copyright>2026</copyright>
     <itunes:subtitle>The Bible teaching archives of Fillmore Christian Church in Fillmore, Missouri.</itunes:subtitle>
@@ -31,6 +31,25 @@
       <itunes:category text="Christianity" />
     </itunes:category>
     <generator>Fillmore Christian Church static podcast feed</generator>
+    <item>
+      <title>Things That Make for Peace</title>
+      <link>https://www.fillmorechristian.org/episode/things-that-make-for-peace/</link>
+      <pubDate>Sun, 27 Dec 2026 16:30:00 +0000</pubDate>
+      <dc:creator>Wakefield Hare</dc:creator>
+      <guid isPermaLink="false">https://www.fillmorechristian.org/episode/things-that-make-for-peace/</guid>
+      <description><![CDATA[Jesus rides into Jerusalem on a colt while His disciples shout, "Peace in heaven," and then He weeps because the city has missed the things which make for peace. In Luke 19:28-44, Wakefield Hare asks what peace is left when Christmas is over and the darkest weeks of winter begin. The peace this world offers runs out. Jesus entered Jerusalem to deal with sin, and through the blood of His cross He Himself is our peace.]]></description>
+      <itunes:subtitle><![CDATA[Jesus rides into Jerusalem on a colt while His disciples shout, "Peace in heaven," and then He weeps because the city has missed the things which make for peace. In Luke 19:28-44, Wakefield Hare asks what peace is left when Christmas is over and the darkest weeks of winter begin. The peace this world offers runs out. Jesus entered Jerusalem to deal with sin, and through the blood of His cross He Himself is our peace.]]></itunes:subtitle>
+      <content:encoded><![CDATA[Jesus rides into Jerusalem on a colt while His disciples shout, "Peace in heaven," and then He weeps because the city has missed the things which make for peace. In Luke 19:28-44, Wakefield Hare asks what peace is left when Christmas is over and the darkest weeks of winter begin. The peace this world offers runs out. Jesus entered Jerusalem to deal with sin, and through the blood of His cross He Himself is our peace.]]></content:encoded>
+      <itunes:summary><![CDATA[Jesus rides into Jerusalem on a colt while His disciples shout, "Peace in heaven," and then He weeps because the city has missed the things which make for peace. In Luke 19:28-44, Wakefield Hare asks what peace is left when Christmas is over and the darkest weeks of winter begin. The peace this world offers runs out. Jesus entered Jerusalem to deal with sin, and through the blood of His cross He Himself is our peace.]]></itunes:summary>
+      <googleplay:description><![CDATA[Jesus rides into Jerusalem on a colt while His disciples shout, "Peace in heaven," and then He weeps because the city has missed the things which make for peace. In Luke 19:28-44, Wakefield Hare asks what peace is left when Christmas is over and the darkest weeks of winter begin. The peace this world offers runs out. Jesus entered Jerusalem to deal with sin, and through the blood of His cross He Himself is our peace.]]></googleplay:description>
+      <enclosure url="https://www.fillmorechristian.org/media/2026-12-27-things-that-make-for-peace.mp3" length="30904480" type="audio/mpeg" />
+      <itunes:explicit>no</itunes:explicit>
+      <googleplay:explicit>no</googleplay:explicit>
+      <itunes:block>no</itunes:block>
+      <googleplay:block>no</googleplay:block>
+      <itunes:author>Wakefield Hare</itunes:author>
+      <itunes:duration>00:32:11</itunes:duration>
+    </item>
     <item>
       <title>Blind to Seeing</title>
       <link>https://www.fillmorechristian.org/episode/blind-to-seeing/</link>
