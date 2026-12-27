@@ -1,30 +1,22 @@
 {
   "schema_version": 1,
-  "service_date": "2026-12-20",
-  "updated_at": "2026-12-14",
+  "service_date": "2026-12-27",
+  "updated_at": "2026-12-27",
   "announcements": [
     {
-      "title": "Lessons and Carols",
-      "when": "Sunday, December 20, 10:00 a.m.",
-      "details": "Nine Scripture readings tell the Christmas story, with a carol after each one. Sunday School meets at 9:00 as usual.",
-      "location": "Fillmore Christian Church"
+      "title": "Fellowship Breakfast",
+      "when": "Sunday, January 3, 2027, 9:45 a.m.",
+      "details": "Join us next Sunday, January 3, for our first Sunday fellowship breakfast from 9:45 to 10:10 a.m. Worship follows at about 10:10."
     },
     {
-      "title": "Gift Wrapping Party",
-      "when": "Sunday, December 20, right after worship",
-      "details": "Stay after the service and help us wrap the gifts for our Adopt a Family.",
-      "location": "Fillmore Christian Church"
-    },
-    {
-      "title": "Worship After Christmas",
-      "when": "Sunday, December 27, 10:00 a.m.",
-      "details": "We have no Christmas Eve or Christmas Day service this year. Join us for worship on the Sunday after Christmas.",
-      "location": "Fillmore Christian Church"
+      "title": "De-Deck the Halls",
+      "when": "Sunday, January 3, 2027, after worship",
+      "details": "After worship next Sunday, January 3, we de-deck the halls. Stay after the service and help us take down the Christmas decorations in the sanctuary."
     },
     {
       "title": "Food Pantry",
-      "when": "December 2026",
-      "details": "The Andrew County Food Pantry December collection is canned protein, such as chili, beef, or hearty soup or stew. Please no fish or chicken. Bring a can or two any Sunday in December."
+      "when": "December 2026 and January 2027",
+      "details": "Sunday, December 27, is the last Sunday for the Andrew County Food Pantry's December collection of canned protein, such as chili, beef, or hearty soup or stew. Please no fish or chicken. The January item is cans of chili with protein."
     },
     {
       "title": "Ice Skating Party",
