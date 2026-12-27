@@ -87,7 +87,7 @@ try {
             $cacheBust = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
             $live = Invoke-RestMethod -Uri "https://www.fillmorechristian.org/announcements.json?v=$cacheBust" -Headers @{ "Cache-Control" = "no-cache" }
             if ($live.service_date -eq $expected.service_date -and $live.announcements.Count -eq $expected.announcements.Count) {
-                $page = Invoke-WebRequest -Uri "https://www.fillmorechristian.org/announcements.html?v=$cacheBust" -UseBasicParsing
+                $page = Invoke-WebRequest -Uri "https://www.fillmorechristian.org/announcements?v=$cacheBust" -UseBasicParsing
                 if ($page.StatusCode -eq 200 -and $page.Content -match "Weekly Announcements") {
                     $verified = $true
                     break
