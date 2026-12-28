@@ -1,22 +1,28 @@
 {
   "schema_version": 1,
-  "service_date": "2026-12-27",
-  "updated_at": "2026-12-27",
+  "service_date": "2027-01-03",
+  "updated_at": "2026-12-28",
   "announcements": [
     {
       "title": "Fellowship Breakfast",
       "when": "Sunday, January 3, 2027, 9:45 a.m.",
-      "details": "Join us next Sunday, January 3, for our first Sunday fellowship breakfast from 9:45 to 10:10 a.m. Worship follows at about 10:10."
+      "details": "Join us Sunday, January 3, for our first Sunday fellowship breakfast from 9:45 to 10:10 a.m. Worship follows at about 10:10."
     },
     {
       "title": "De-Deck the Halls",
       "when": "Sunday, January 3, 2027, after worship",
-      "details": "After worship next Sunday, January 3, we de-deck the halls. Stay after the service and help us take down the Christmas decorations in the sanctuary."
+      "details": "Please stay after worship on Sunday, January 3, if you can help us take down the Christmas decorations in the sanctuary."
+    },
+    {
+      "title": "Nursing Home Worship",
+      "when": "Sunday, January 10, 2027, 2:00 and 3:00 p.m.",
+      "details": "Join us to sing hymns, read Scripture and visit with residents at LaVerna at 2:00 p.m. and Abundant Acres at 3:00 p.m. All ages are welcome. Ask Brenda Barnes if you would like to help or ride along.",
+      "location": "LaVerna and Abundant Acres"
     },
     {
       "title": "Food Pantry",
-      "when": "December 2026 and January 2027",
-      "details": "Sunday, December 27, is the last Sunday for the Andrew County Food Pantry's December collection of canned protein, such as chili, beef, or hearty soup or stew. Please no fish or chicken. The January item is cans of chili with protein."
+      "when": "January 2027",
+      "details": "For January, we're collecting cans of chili with protein for the Andrew County Food Pantry. You can bring them any Sunday in January."
     },
     {
       "title": "Ice Skating Party",
